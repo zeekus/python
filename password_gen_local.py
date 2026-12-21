@@ -2,7 +2,9 @@
 # filename: password_gen_local.py
 # description: local random password generator
 
-import random
+#import random - not good for security 
+import secrets
+random = secrets.SystemRandom()
 
 # Character range function
 def range_char(start, stop):
